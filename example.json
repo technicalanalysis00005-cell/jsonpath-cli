@@ -1,0 +1,58 @@
+{
+  "store": {
+    "book": [
+      {
+        "category": "reference",
+        "author": "Nigel Rees",
+        "title": "Sayings of the Century",
+        "price": 8.95,
+        "isbn": "978-0061964"
+      },
+      {
+        "category": "fiction",
+        "author": "Evelyn Waugh",
+        "title": "Sword of Honour",
+        "price": 12.99,
+        "isbn": "978-0316769"
+      },
+      {
+        "category": "fiction",
+        "author": "Herman Melville",
+        "title": "Moby Dick",
+        "price": 8.99,
+        "isbn": "978-1503280"
+      },
+      {
+        "category": "fiction",
+        "author": "J. R. R. Tolkien",
+        "title": "The Lord of the Rings",
+        "price": 22.99,
+        "isbn": "978-0544003"
+      }
+    ],
+    "bicycle": {
+      "color": "red",
+      "price": 19.95
+    }
+  },
+  "users": [
+    {
+      "name": "Alice",
+      "age": 30,
+      "email": "alice@example.com",
+      "active": true
+    },
+    {
+      "name": "Bob",
+      "age": 25,
+      "email": "bob@example.com",
+      "active": false
+    },
+    {
+      "name": "Charlie",
+      "age": 35,
+      "email": "charlie@example.com",
+      "active": true
+    }
+  ]
+}
